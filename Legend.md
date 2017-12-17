@@ -2,9 +2,9 @@
 ## Example code
 //Description		//**dna > i/o** Code(4)	//Algorithm
 Basic with length:	test			Hi!
-Code length basic:	test			«bs*4»Hi!«ctrl»a«-ctrl»
-With note:		test			«//print Hi! and select it»«bs*4»Hi!«shift»«left*3»«-shift»
-No code length:		«tests»			«bs*5»Hi 
+Code length basic:	test			«bs\*4»Hi!«ctrl»a«-ctrl»
+With note:		test			«//print Hi! and select it»«bs\*4»Hi!«shift»«left\*3»«-shift»
+No code length:		«tests»			«bs\*5»Hi 
 No code length2:	**«tests-»**		**Yeah Buddy** 
 Connect db items:	«tests-»		Yeah Buddy «tests»
 <br>Ultimately your text box will look like this before you ctrl+s to save item: **«tests-»Yeah Buddy!**
@@ -15,7 +15,7 @@ Press **right ctrl** or
 **left ctrl + left shift + backspace**
 to initialize (**dna > «**)
 then type 'tests' in a text box outside the program for algorithm / output.
-No tab between code and algorithm example: «tests»«bs*5»Hi 
+No tab between code and algorithm example: «tests»«bs\*5»Hi 
 Add a minus sign to auto backspace: «tests-»Hi
 **left ctrl + space**: initialize
 <br>Connect db items:
@@ -29,14 +29,14 @@ On your keyboard quickly press and release the **Right Ctrl** key to initialize 
 Now type **test4** in a text box some where outside the program for output
 
 Tip:	
-Press/hold **Pause/Break** key on keyboard to abort 
+Press or hold **Pause/Break** key on keyboard to abort 
 
 Built and tested on Windows 8, 10 Pro 32-bit, and 64-bit. 
 Desktop application; More examples below. 
 
 ## More examples
 //api
-		test		«bs*4»Hi!«left»«shift»«left*2»«-shift»
+		test		«bs\*4»Hi!«left»«shift»«left\*2»«-shift»
 		test		¤¤¤¤Hi!‡°‡‡ø
 
 //Sendkeys
@@ -44,7 +44,7 @@ sendkeys:	test		sk:{bs 4}Hello!+{left 6}
 sendkeys1:	test		«:{bs 4}there{left 5}»hello«:+;+0»
 sk pro:(#1)	tes.		«:^x{bs 3}+,^v+. +,/^v+.^{left}»
 
-#1: ^=ctrl ^x=cut, {bs 3}=backspace*3, +=shift, ^v=paste, ^{left}= ctrl + left
+#1: ^=ctrl ^x=cut, {bs 3}=backspace\*3, +=shift, ^v=paste, ^{left}= ctrl + left
 
 dna > **io code/key**
 **tes.** =  t e s escape
@@ -60,7 +60,7 @@ To get «algorithm codes» for keyboard & mouse event: Right click db text box o
 «scroll»			sc					//toggle scroll lock 
 «enter» 			e		¬	«sk:~»		//press enter key
 «right*#» 			r		†	«:{right #}»  	//press right key (notes: «right*#» # = 1-99, «right*#:#-#» random ex. «right*#:1-3»)
-«bs*3» 				b		¤	«:{bs 3}»	//press back-space key 3 times
+«bs\*3» 				b		¤	«:{bs 3}»	//press back-space key 3 times
 «ctrl»«-ctrl»			c		•Þ	«:^»		//ctrl key hold, ctrl key release
 «alt»«-alt»			a		¹ª	«:%»		//alt hold, alt release
 «shift»«-shift»			s		°ø	«:+»		//shift hold, shift release
@@ -139,7 +139,7 @@ Tip: Use Sendkeys to output miscellaneous characters. Example: **«sendkeys:á�
 «lcase»			lc					//lowercase clipboard
 «<cb»			 					//temporarily add clipboard to db
 «>cb»			 					//clipboard to text (first line for in between functionality) 
-«x*»				«left*»			 	//print clipboard length (copy text then ctrl+v or f1 in between *» ex. «left*64»)
+«x*»				«left*»			 	//print clipboard length (copy text then ctrl+v or f1 in between *» ex. «left\*64»)
 «a»			 					//alert
 
 «audio:c:/?.wav»	au	?«audio:c:/ding.wav»?	//play .wav file (or «Audio:c:/?.wav» //wait option)
@@ -261,7 +261,7 @@ long hold f5 then release:				run selected text
 'export' + enter:					export db
 'config' + enter:					edit user.config (file location can be found in task manager. right click column, and check Command line.)
 'dna' + enter:						aftermarket bg (true: od, odd, ar, sl, bg: odd/dna.png) | 'dna' escape + enter: adjust font
-'«* (ctrl + v)»':					paste clipboard length (press ctrl + v after *  to print clipboard length)  example output: «enter*3»
+'«* (ctrl + v)»':					paste clipboard length (press ctrl + v after *  to print clipboard length)  example output: «enter\*3»
 'wb' + enter:						toggle main bg web browser (skin > main bg img > all files > .html or .htm file)
 'browser' + enter:					show browser tab (dbl click tab to hide browser) |  lctrl + bs: back, lctrl + |: forward, lctrl + enter: navigate to...
 'virtual store' + enter:				open C:\Users\..\AppData\Local\VirtualStore (export > db.txt backup location)
@@ -306,7 +306,7 @@ escape + insert:		test selected item
 long hold f5 then release:	run / test item
 ctrl + c:			copy selected item
 ctrl + mouse wheel:		adjust font size
-alt + click item:		strand / tether run  ex. «strand:#*#», «strand:32*2», «strand:64»
+alt + click item:		strand / tether run  ex. «strand:#*#», «strand:32\*2», «strand:64»
 f1:				show database item text tip
 left alt:			show database item index tip (for strand:#)
 left:				home
@@ -329,7 +329,7 @@ Or right click add, delete, delete all, in db menu
 -mouse menu shortcuts:			«m-r» or «x:y» = mouse return, «l-c» = left click, «r-c» = right click...
 -uncheck tips:				database item edit option # 2 
 -double click main background:		toggle tabs visibility
--left ctrl + enter inside of «» symbol:	prints * or : * for «code*##' of times to run»  example:  «up*3» (up 3 times)  
+-left ctrl + enter inside of «» symbol:	prints * or : * for «code*##' of times to run»  example:  «up\*3» (up 3 times)  
 -press space when starting app: 	no tab view (show touch screen bar)
 -hold left ctrl when starting app:	switch touch screen bar on (no tab view)
 -tab complete | «-tab»:			pess tab inside of «x[tab]»
@@ -393,7 +393,7 @@ dna > '«al + enter':		toggle auto lock (dna > »)
 dna > '«nl + enter':		toggle no length run (dna > «)
 dna > '«st + enter':		show tabs
 
-«value*#» 	ex. «enter*3»						//press «value» key 3 times
+«value*#» 	ex. «enter\*3»						//press «value» key 3 times
 «value*#:#-#» 	ex. «enter*#:1-3», «enter*r:0-1», «test*#:1-30»		//generate random option 
 
 ## Manual App Settings: (config + enter)
