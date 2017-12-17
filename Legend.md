@@ -398,20 +398,20 @@ dna > '«st + enter':		show tabs
 
 ## Manual App Settings: (config + enter)
 //SettingOEMSleep 
-	(adjust milliseconds for «,»)
+//	(adjust milliseconds for «,»)
 //SettingBackgroundImageLayout (main bg image)
-	0: none
-	1: tile
-	2: center
-	3: stretch
-	4: zoom
+//	0: none
+//	1: tile
+//	2: center
+//	3: stretch
+//	4: zoom
 //key « 
-	SettingLctrlSpace_key
-	SettingEscComma_key
-	SettingLctrlLshftBs_key
+//	SettingLctrlSpace_key
+//	SettingEscComma_key
+//	SettingLctrlLshftBs_key
 //SettingOptionsOnTipShow
-	true: show dna > tip (menu: options > on)
+//	true: show dna > tip (menu: options > on)
 //SettingAutoRetryAppError (+ SettingOEMSleep in between retries) 
-	true: auto retry from error (press pause break key to abort)
-	false: show retry yesno message
+//	true: auto retry from error (press pause break key to abort)
+//	false: show retry yesno message
 </pre>
