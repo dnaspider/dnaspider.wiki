@@ -1,22 +1,23 @@
-![](https://github.com/dnaspider/dnaspider/releases/download/v2.2.5.3/dna.png)<pre>
-//Example		//**dna > i/o** Code(4)	//Algorithm
+![dnaspider logo](https://github.com/dnaspider/dnaspider/releases/download/v2.2.5.3/dna.png "dnaspider")<pre>
+## Example code
+//Description		//**dna > i/o** Code(4)	//Algorithm
 Basic with length:	test			Hi!
 Code length basic:	test			«bs*4»Hi!«ctrl»a«-ctrl»
 With note:		test			«//print Hi! and select it»«bs*4»Hi!«shift»«left*3»«-shift»
 No code length:		«tests»			«bs*5»Hi 
 No code length2:	**«tests-»**		**Yeah Buddy** 
 Connect db items:	«tests-»		Yeah Buddy «tests»
-
 <br>Ultimately your text box will look like this before you ctrl+s to save item: **«tests-»Yeah Buddy!**
-<br>//Example notes:
+<br>Example notes:
 No code length run: 
-press **right ctrl** or
+Press **right ctrl** or
 **escape + comma** or
-**left ctrl + left shift + backspace** to initialize (**dna > «**)
-then type 'tests' for algorithm / output.
+**left ctrl + left shift + backspace**
+to initialize (**dna > «**)
+then type 'tests' in a text box outside the program for algorithm / output.
 No tab between code and algorithm example: «tests»«bs*5»Hi 
-left ctrl + space: initialize
-Add a minus sign to auto backspace: «tests-»Hi 
+Add a minus sign to auto backspace: «tests-»Hi
+**left ctrl + space**: initialize
 <br>Connect db items:
 db:
 «test1-»Hi
@@ -27,7 +28,7 @@ db:
 On your keyboard quickly press and release the **Right Ctrl** key to initialize no code length mode **dna > «**
 Now type **test4** in a text box some where outside the program for output
 
-Tips:	
+Tip:	
 Press/hold **Pause/Break** key on keyboard to abort 
 
 Built and tested on Windows 8, 10 Pro 32-bit, and 64-bit. 
@@ -119,7 +120,7 @@ To get «algorithm codes» for keyboard & mouse event: Right click db text box o
 **«:»**			 	«:^+{home}»			//sendkeys: key (ctrl shift home)
 sendkeys:	 	 	sendkeys:{bs 4}«»{left}		//sendkeys:keys (only in beginning of text box)
 sk:		 	 	sk:{bs 4}«»{left}		//sendkeys:keys (only in beginning of text box also)
-Tip: Use Sendkeys to output miscellaneous characters. Example: **«sendkeys:á฿©{left 3}»**
+Tip: Use Sendkeys to output miscellaneous characters. Example: **«sendkeys:á฿©👌{left 3}»**
 
 «clipboard:»«cb:»	cb	«cb:copy»			//store value in clipboard | copy
 «cb»			 					//print clipboard | paste
@@ -155,7 +156,7 @@ Tip: Use Sendkeys to output miscellaneous characters. Example: **«sendkeys:á�
 «io»			 				//clear dna > io
 «io:?»				«io:x»	 	 	//dna > x 
 «io:<<»				«io:<<»	 	 	//dna > «
-«io:>>»				«io:>>» 	 		//lock dna > » 
+«io:>>»				«io:>>» 	 	//lock dna > » 
 «b:»			bro	«b:?.com»		//internal browser. example: «b:?.com»
 «ignore-mouse-check»	imc				//ignore mouse option off
 «ignore-mouse-uncheck»	imu				//ignore mouse option on
