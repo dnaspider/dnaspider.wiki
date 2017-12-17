@@ -324,30 +324,6 @@ db comments:			1.) //comments 2.) comments// 3.) 'comments / 'text
 '.delete' + click	temporarily delete selected item
 Or right click add, delete, delete all, in db menu
 
-## Misc. notes
--to make blank key «» symbol:		left control + enter, middle click mouse inside of text box, or press tab
--mouse menu shortcuts:			«m-r» or «x:y» = mouse return, «l-c» = left click, «r-c» = right click...
--uncheck tips:				database item edit option # 2 
--double click main background:		toggle tabs visibility
--left ctrl + enter inside of «» symbol:	prints * or : * for «code*##' of times to run»  example:  «up\*3» (up 3 times)  
--press space when starting app: 	no tab view (show touch screen bar)
--hold left ctrl when starting app:	switch touch screen bar on (no tab view)
--tab complete | «-tab»:			pess tab inside of «x[tab]»
--shrink program twice:			toggle icon
--white space tab complete:		«ws+tab: «ws»«-ws» | «wsp+tab: ‹› | ex. ‹ignore white space, place «code» here›
--quick delete: 				set text to "d" and click db item
-
-## More «auto complete»
-rco:	 right ctrl	 example: «rco[tab]»
-lco:	 left ctrl
-ra:	 right alt
-la:	 left alt
-rw:	 right win
-lw:	 left win
-rs:	 right shift
-ls:	 left shift
-ww or wr:	 	«win»r«-win»«app:run»
-
 ## Value + tab: auto complete (text box)	
 r:	restart		example: r+tab (Pressing r then tab key in beginning of text prints restart. Now press enter to restart)
 e:	exit
@@ -377,13 +353,35 @@ co:	config
 sk:	skin
 v:	virutal store
 ex:	export
-
+## More «auto complete»
+rco:	 right ctrl	 example: «rco[tab]»
+lco:	 left ctrl
+ra:	 right alt
+la:	 left alt
+rw:	 right win
+lw:	 left win
+rs:	 right shift
+ls:	 left shift
+ww or wr:	 	«win»r«-win»«app:run»
 
 «media-stop»
 «media-play-pause»		mpp	
 «media-previous-track»		mpt	
 «media-next-track»		mnt	
 «media-select»
+
+## Misc. notes
+-to make blank key «» symbol:		left control + enter, middle click mouse inside of text box, or press tab
+-mouse menu shortcuts:			«m-r» or «x:y» = mouse return, «l-c» = left click, «r-c» = right click...
+-uncheck tips:				database item edit option # 2 
+-double click main background:		toggle tabs visibility
+-left ctrl + enter inside of «» symbol:	prints * or : * for «code*##' of times to run»  example:  «up\*3» (up 3 times)  
+-press space when starting app: 	no tab view (show touch screen bar)
+-hold left ctrl when starting app:	switch touch screen bar on (no tab view)
+-tab complete | «-tab»:			pess tab inside of «x[tab]»
+-shrink program twice:			toggle icon
+-white space tab complete:		«ws+tab: «ws»«-ws» | «wsp+tab: ‹› | ex. ‹ignore white space, place «code» here›
+-quick delete: 				set text to "d" and click db item
 
 «x» 	// hold: 		x = lctrl, rctrl, lshift, rshift, lwin, rwin, lalt, ralt
 «-x»	//-release
@@ -394,7 +392,7 @@ dna > '«nl + enter':		toggle no length run (dna > «)
 dna > '«st + enter':		show tabs
 
 «value*#» 	ex. «enter\*3»						//press «value» key 3 times
-«value*#:#-#» 	ex. «enter*#:1-3», «enter*r:0-1», «test*#:1-30»		//generate random option 
+«value*#:#-#» 	ex. «enter*#:1-3», «enter\*r:0-1», «test*#:1-30»		//generate random option 
 
 ## Manual App Settings: (config + enter)
 //SettingOEMSleep 
