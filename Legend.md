@@ -1,4 +1,4 @@
-![dnaspider logo](https://github.com/dnaspider/dnaspider/releases/download/v2.2.5.3/dna.png "dnaspider")<pre>
+![dnaspider logo](https://github.com/dnaspider/dnaspider/blob/master/dna.png "dnaspider")<pre>
 ## Example code
 //Description		//**dna > i/o** Code(4)	//Algorithm
 Basic with length:	test			Hi!
