@@ -1,4 +1,22 @@
-![dnaspider logo](https://github.com/dnaspider/dnaspider/blob/master/dna.png "dnaspider")<pre>
+![]( "dnaspider")<pre>
+[Examples](https://github.com/dnaspider/dnaspider/wiki/Legend#example-code)
+<br>
+
+Codes:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Keyboard](https://github.com/dnaspider/dnaspider/wiki/Legend#keyboard)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mouse](https://github.com/dnaspider/dnaspider/wiki/Legend#mouse-menu)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Sleep](https://github.com/dnaspider/dnaspider/wiki/Legend#sleep)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Internal](https://github.com/dnaspider/dnaspider/wiki/Legend#internals)
+
+Db:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[List](https://github.com/dnaspider/dnaspider/wiki/Legend#internal-db-list-box-option-and-commands)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Text](https://github.com/dnaspider/dnaspider/wiki/Legend#internal-db-text-box-options-and-commands)
+
+Misc.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Auto Complete](https://github.com/dnaspider/dnaspider/wiki/Legend#value--tab-auto-complete-text-box)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Notes](https://github.com/dnaspider/dnaspider/wiki/Legend#misc-notes)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Settings](https://github.com/dnaspider/dnaspider/wiki/Legend#manual-app-settings-config--enter)
+
 ## Example code
 //Description		//**dna > i/o** Code(4)	//Algorithm
 Basic with length:	test			Hi!
