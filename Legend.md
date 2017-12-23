@@ -299,6 +299,7 @@ f4:							clear text
 down:							end
 up:							home
 click :1 | :2 | >txt | <txt:				click '>' , '<' , ':1' or ':2'  in start of text box to auto erase
+'dt' + enter:						toggle show db tab dna > tip
 'ex' + enter:						drag program to extended screen
 'w7' + enter:						Windows 7 tab complete
 'skin' + enter:						customize program
@@ -413,21 +414,25 @@ dna > '«st + enter':		show tabs
 «value*#:#-#» 	ex. «enter*#:1-3», «enter\*r:0-1», «test*#:1-30»		//generate random option 
 
 ## Manual App Settings: (config + enter)
-//SettingOEMSleep 
-//	(adjust milliseconds for «,»)
-//SettingBackgroundImageLayout (main bg image)
-//	0: none
-//	1: tile
-//	2: center
-//	3: stretch
-//	4: zoom
-//key « 
-//	SettingLctrlSpace_key
-//	SettingEscComma_key
-//	SettingLctrlLshftBs_key
-//SettingOptionsOnTipShow
-//	true: show dna > tip (menu: options > on)
-//SettingAutoRetryAppError (+ SettingOEMSleep in between retries) 
-//	true: auto retry from error (press pause break key to abort)
-//	false: show retry yesno message
+SettingOEMSleep 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(adjust milliseconds for «,»)
+
+SettingBackgroundImageLayout (main bg image)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0: none
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1: tile
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2: center
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3: stretch
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4: zoom
+
+key « 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SettingLctrlSpace_key
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SettingEscComma_key
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SettingLctrlLshftBs_key
+
+SettingOptionsOnTipShow
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;true: show dna > tip (menu: options > on)
+
+SettingAutoRetryAppError (+ SettingOEMSleep in between retries) 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;true: auto retry from error (press pause break key to abort)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;false: show retry yesno message
 </pre>
