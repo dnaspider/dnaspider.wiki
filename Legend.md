@@ -1,7 +1,7 @@
+[&nbsp;](https://github.com/dnaspider/dnaspider/wiki/Legend#Top)
 ![]( "dnaspider")<pre>
 [Examples](https://github.com/dnaspider/dnaspider/wiki/Legend#example-code)
 <br>
-
 Codes:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Keyboard](https://github.com/dnaspider/dnaspider/wiki/Legend#keyboard)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mouse](https://github.com/dnaspider/dnaspider/wiki/Legend#mouse-menu)
@@ -147,9 +147,9 @@ Tip: Use Sendkeys to output miscellaneous characters. Example: **«sendkeys:á�
 «+ - / \ mod:##»		 				//copy clipboard answer x:# (x=+ - / \ mod) 
 «+:»			 	«+:1»				//copy clipboard answer cb + #
 «-:»			 	«-:1»				//copy clipboard answer cb - #
-«*:»			 	«*:2»				//copy clipboard answer cb + #
+«\*:»			 	«\*:2»				//copy clipboard answer cb + #
 «/:»			 	«/:2»				//copy clipboard answer cb / #
-«\:»			 	«\:2»				//copy clipboard answer cb \ #
+«\\:»			 	«\\:2»				//copy clipboard answer cb \ #
 «mod:»			 	«mod:3»				//copy clipboard answer cb mod #
 «++»			 					//print clipboard value + 1 
 «--»			 					//print clipboard value - 1 
@@ -437,4 +437,6 @@ SettingOptionsOnTipShow
 SettingAutoRetryAppError (+ SettingOEMSleep in between retries) 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;true: auto retry from error (press pause break key to abort)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;false: show retry yesno message
+
+[Top](https://github.com/dnaspider/dnaspider/wiki/Legend#Top)
 </pre>
