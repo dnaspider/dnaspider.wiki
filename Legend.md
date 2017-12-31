@@ -205,6 +205,7 @@ Tip: Use Sendkeys to output miscellaneous characters. Example: **«sendkeys:á�
 ## Internal db text box options and commands
 'help' or '?' + enter:					view manual/ internal documentation/ legend (f1: toggle tips, double click to clear)
 double click blank text box:				get dna > 'code'
+'>sk'							edit custom key for special « 	//type >sk then press ctrl then custom key  example: >sk lctrl lctrl
 right click						editor menu
 ctrl + space						editor menu (ctrl + space again: db menu)
 ctrl + right click or right click hold + move:		db menu
@@ -299,6 +300,7 @@ f4:							clear text
 down:							end
 up:							home
 click :1 | :2 | >txt | <txt:				click '>' , '<' , ':1' or ':2'  in start of text box to auto erase
+'si' + enter:						sizable
 'dt' + enter:						toggle show db tab dna > tip
 'ex' + enter:						drag program to extended screen
 'w7' + enter:						Windows 7 tab complete
