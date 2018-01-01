@@ -205,7 +205,7 @@ Tip: Use Sendkeys to output miscellaneous characters. Example: **«sendkeys:á�
 ## Internal db text box options and commands
 'help' or '?' + enter:					view manual/ internal documentation/ legend (f1: toggle tips, double click to clear)
 double click blank text box:				get dna > 'code'
-'>sk'							edit custom key for special « 	//type >sk then press ctrl then custom key  example: >sk lctrl lctrl
+'>sk'							edit custom key for special « 	//type >sk then custom key  example: >sk ctrl
 right click						editor menu
 ctrl + space						editor menu (ctrl + space again: db menu)
 ctrl + right click or right click hold + move:		db menu
