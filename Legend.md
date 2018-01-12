@@ -308,9 +308,12 @@ click :1 | :2 | >txt | <txt:				click '>' , '<' , ':1' or ':2'  in start of text
 'skin' + enter:						customize program
 'hide' + enter:						hide program
 'ht' + enter:						hide tabs
+'h' + enter:						hide
 **h + escape**: 						toggle visibility
 **'dna' + escape + enter**: 				aftermarket customization (first place dna.png in C:\Users\\?\OneDrive\dna)
 'exit' + enter:						exit program
+'x' + enter:						exit
+
 
 'sl' + enter:						toggle scroll lock run / repeat (config: SettingScrollLockRun)
 escape + scroll lock: 					auto copy selected text, press again to auto add copied text to db or set text box to < and press scroll lock for auto add cb | options: set text box to > and press scroll lock for auto add selected/copied text to text box (first line for in between functionality. ex. >«enter») | set text to <' or ' and press esc + scroll lock to add selected text (add 'cb / just text option) | press right ctrl and type new code, select some text, then press [esc + scroll lock] to auto add code /w cb («test»test) | hold esc longer («test-»test)
