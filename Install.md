@@ -1,4 +1,3 @@
-
 <h2>dna.appx install</h2>
 <h3>Install dnaspider.cer certificate</h3>
 	&nbsp;&nbsp;Click dnaspider.cer<br>
@@ -19,5 +18,13 @@
 	&nbsp;&nbsp;Certificates<br>
 	&nbsp;&nbsp;Delete Issued To<br>
 	&nbsp;&nbsp;dnaspider@live.com<br>
+
+<h2>dna.exe install</h2>
+<h3>Extract portable .exe from .appx</h3>
+	&nbsp;&nbsp;Rename dna.appx to dna.appx.zip<br>
+	&nbsp;&nbsp;Right click, Extract<br>
+	&nbsp;&nbsp;dna.exe located in dna folder<br>
+<h3>Delete or reset db</h3>
+	&nbsp;&nbsp;Delete dnaspider folder from ./AppData/Local<br>
 
 <br>[Download](https://github.com/dnaspider/dnaspider/releases "latest compile")
