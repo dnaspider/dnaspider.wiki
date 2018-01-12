@@ -265,6 +265,7 @@ long hold f5 then release:				run selected text
 'ws' + enter:						toggle ignore white space 
 'bg' + enter:						edit background image
 'ar' + enter:						toggle auto retry «app:Error»
+'ato' + enter:						edit auto retry «app:Error»
 'op' + enter:						change opacity (ex. 0.5)
 'od' + enter:						toggle export to OneDrive 
 'odd' + enter:						edit OneDrive directory (change export to OneDrive folder)
