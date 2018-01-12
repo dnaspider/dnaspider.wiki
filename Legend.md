@@ -221,7 +221,7 @@ ctrl + u:						update (save text -> db selected item)
 ctrl + f:						find selected text in db (to search text, hide db workspace, select text and press lctrl + f, lctrl + f again to find next match)
 esc + insert | right ctrl + enter | esc + period:	test / run
 long hold f5 then release:				run selected text
-'>':							append item (db item to text)
+'>':							set text box to > then click db item to append to text box (db item to text) or press scroll lock to append selected text
 '<' + 'text':						insert to db (text to db) | example: <test (click db item)
 'sendkeys:' or 'sk:' 					stock sendkeys (ex. testsk:{left 4}) 
 '0'							remove new line (run)
